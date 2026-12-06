@@ -1,0 +1,7 @@
+customer_id,customer_fname,customer_lname,email,location,age,mobile
+1,Ram,K,ram@mail.com,Hyderabad,25,9999999999
+2,Rahul,Sharma,rahul@mail.com,Delhi,28,9876543210
+3,Anita,Verma,anita@mail.com,Chennai,32,9876543211
+4,Karan,Mehta,karan@mail.com,Mumbai,24,9876543212
+5,Priya,Nair,priya@mail.com,Bangalore,29,9876543213
+6,Vikram,Singh,vikram@mail.com,Hyderabad,35,9876543214
